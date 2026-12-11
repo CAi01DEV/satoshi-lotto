@@ -1,0 +1,14 @@
+Satoshi Lotto v0.3.1
+
+=== cpuminer-opt ===
+b34565bfaca5da9ed894a326e3ba0dfe459550a4
+--with-curl 'CFLAGS=-O3 -march=native -Wall'
+
+=== bfgminer ===
+866fd36f3a77d181805b899d5d306bd87b01f704
+--enable-opencl --disable-other-drivers --disable-adl --without-curses
+
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+rustc 1.100.1 (20ddd0171 2026-11-25)
+v22.23.5
+11.10.0
