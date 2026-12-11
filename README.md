@@ -1,4 +1,4 @@
-# satoshi-lotto
+# ₿ Satoshi Lotto
 A small Bitcoin solo mining application for Linux, with CPU and GPU support. Built for experimentation, learning and a little bit of luck.
 This is the first public alpha of Satoshi Lotto.
 
@@ -7,12 +7,10 @@ CPU and experimental GPU mining are included, along with temperature monitoring,
 Two Linux builds are available: DEB and AppImage.
 Please remember that this is an early release. Hardware compatibility is still limited, and finding a Bitcoin block with a CPU or GPU is extremely unlikely.
 If you find a bug or something doesn't work on your machine, please let me know.
-# ₿ Satoshi Lotto
 
-**What if your old computer got lucky one day?**
+**What if your old computer can be lucky one day?**
 
 Satoshi Lotto started as a little experiment. I wanted to see if I could make Bitcoin solo mining accessible again to people who don't own expensive mining hardware.
-
 Of course, the chances of finding a Bitcoin block with a regular computer are extremely small. This project isn't about making money or competing with ASIC mining farms. It's about experimenting, learning and having a bit of fun along the way.
 
 ## What it does
